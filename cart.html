@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PeakGrip | Keranjang Belanja</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <span class="logo-icon">🧗</span>
+          <span class="logo-text">PeakGrip</span>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html">Beranda</a>
+          <a href="shop.html">Shop</a>
+          <a href="customer-service.html">Customer Service</a>
+          <a href="about.html">Tentang</a>
+          <a href="contact.html">Kontak</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="nav-btn">Masuk</button>
+          <div class="cart-icon">
+            🛒
+            <span id="cart-count" class="cart-badge">0</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- TITLE -->
+    <section class="section">
+      <div class="container">
+        <h1 class="cart-title">Keranjang Belanja</h1>
+        <p class="cart-subtitle">
+          Cek kembali gear yang akan kamu beli sebelum lanjut ke proses checkout.
+        </p>
+      </div>
+    </section>
+
+    <!-- CART CONTENT -->
+    <section class="section cart-section">
+      <div class="container">
+        <p id="cart-empty-message" class="shop-empty-message" hidden>
+          Keranjang kamu masih kosong. Yuk, mulai pilih gear dari halaman
+          <a href="shop.html">Shop</a>.
+        </p>
+
+        <div id="cart-layout" class="cart-layout" hidden>
+          <!-- Item list -->
+          <div class="cart-items-card">
+            <div id="cart-items"></div>
+          </div>
+
+          <!-- Summary -->
+          <aside class="cart-summary-card">
+            <h2>Ringkasan Belanja</h2>
+            <div class="cart-summary-row">
+              <span>Total item</span>
+              <span id="cart-summary-count">0</span>
+            </div>
+            <div class="cart-summary-row">
+              <span>Subtotal</span>
+              <span id="cart-summary-total">Rp 0</span>
+            </div>
+            <p class="cart-summary-note">
+              Ongkos kirim dan metode pembayaran di halaman ini hanya simulasi
+              untuk keperluan portfolio.
+            </p>
+            <a href="checkout.html" id="cart-checkout-btn" class="btn btn-primary btn-full">
+              Lanjut ke Checkout
+            </a>
+            <button type="button" id="cart-clear-btn" class="btn btn-ghost btn-full">
+              Hapus Semua Item
+            </button>
+            <a href="shop.html" class="cart-back-link">← Lanjut Belanja</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>
+          <h3>PeakGrip Climbing Store</h3>
+          <p>
+            Toko online peralatan panjat tebing yang berfokus pada safety dan
+            kenyamanan climber di seluruh Indonesia.
+          </p>
+        </div>
+        <div>
+          <h4>Kontak</h4>
+          <p>
+            Email:
+            <a href="mailto:satriaparama123@gmail.com"
+              >satriaparama123@gmail.com</a
+            >
+          </p>
+          <p>WhatsApp: +62 8xx-xxxx-xxxx</p>
+        </div>
+        <div>
+          <h4>Customer Service</h4>
+          <p>Senin–Jumat: 09.00–18.00</p>
+          <p>Sabtu: 10.00–16.00</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 PeakGrip. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PeakGrip Climbing Store | Shop</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- NAVBAR (sama seperti index) -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <span class="logo-icon">🧗</span>
+          <span class="logo-text">PeakGrip</span>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html">Beranda</a>
+          <a href="shop.html" class="active">Shop</a>
+          <a href="customer-service.html">Customer Service</a>
+          <a href="about.html">Tentang</a>
+          <a href="contact.html">Kontak</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="nav-btn">Masuk</button>
+          <div class="cart-icon">
+            🛒
+            <span id="cart-count" class="cart-badge">0</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- HEADER SHOP -->
+    <section class="shop-hero">
+      <div class="container shop-hero-inner">
+        <div>
+          <h1>Katalog Peralatan Panjat Tebing</h1>
+          <p>
+            Jelajahi koleksi harness, helmet, climbing shoes, rope, dan gear
+            lainnya dari brand-brand ternama dunia.
+          </p>
+        </div>
+        <div class="shop-hero-highlight">
+          <span>15+ Produk Premium</span>
+          <span>Fokus pada safety & kenyamanan</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILTER & SEARCH -->
+    <section class="section">
+      <div class="container">
+        <div class="shop-controls">
+          <div class="shop-search">
+            <label for="search-input">Cari produk</label>
+            <input
+              type="search"
+              id="search-input"
+              placeholder="Cari berdasarkan nama atau brand..."
+            />
+          </div>
+          <div class="shop-filters">
+            <div class="shop-filter-group">
+              <label for="category-filter">Kategori</label>
+              <select id="category-filter">
+                <option value="">Semua Kategori</option>
+                <!-- opsi kategori lain ditambahkan via JavaScript -->
+              </select>
+            </div>
+            <div class="shop-filter-group">
+              <label for="sort-filter">Urutkan</label>
+              <select id="sort-filter">
+                <option value="">Default</option>
+                <option value="price-asc">Harga Terendah</option>
+                <option value="price-desc">Harga Tertinggi</option>
+                <option value="name-asc">Nama A-Z</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- GRID PRODUK -->
+        <div id="shop-products" class="product-grid">
+          <!-- Diisi lewat JavaScript -->
+        </div>
+
+        <!-- Info jika tidak ada produk -->
+        <p id="shop-empty-message" class="shop-empty-message" hidden>
+          Produk tidak ditemukan. Coba ubah kata kunci atau kategori.
+        </p>
+      </div>
+    </section>
+
+    <!-- FOOTER (sama seperti index) -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>
+          <h3>PeakGrip Climbing Store</h3>
+          <p>
+            Toko online peralatan panjat tebing yang berfokus pada safety dan
+            kenyamanan climber di seluruh Indonesia.
+          </p>
+        </div>
+        <div>
+          <h4>Kontak</h4>
+          <p>
+            Email:
+            <a href="mailto:satriaparama123@gmail.com"
+              >satriaparama123@gmail.com</a
+            >
+          </p>
+          <p>WhatsApp: +62 8xx-xxxx-xxxx</p>
+        </div>
+        <div>
+          <h4>Customer Service</h4>
+          <p>Senin–Jumat: 09.00–18.00</p>
+          <p>Sabtu: 10.00–16.00</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 PeakGrip. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

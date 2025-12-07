@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PeakGrip | Kontak Kami</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <span class="logo-icon">🧗</span>
+          <span class="logo-text">PeakGrip</span>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html">Beranda</a>
+          <a href="shop.html">Shop</a>
+          <a href="customer-service.html">Customer Service</a>
+          <a href="about.html">Tentang</a>
+          <a href="contact.html" class="active">Kontak</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="nav-btn">Masuk</button>
+          <div class="cart-icon">
+            🛒
+            <span id="cart-count" class="cart-badge">0</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="section contact-hero">
+      <div class="container contact-hero-inner">
+        <div>
+          <h1>Hubungi PeakGrip</h1>
+          <p>
+            Punya pertanyaan seputar ukuran, jenis gear, atau butuh rekomendasi
+            peralatan? Kirim pesan, kami siap membantu.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- GRID KONTAK -->
+    <section class="section">
+      <div class="container contact-grid">
+        <!-- FORM KONTAK -->
+        <div class="contact-card">
+          <h2>Kirim Pesan</h2>
+          <p class="contact-subtitle">
+            Form ini hanya simulasi untuk keperluan portfolio. Data yang kamu
+            isi tidak benar-benar dikirim.
+          </p>
+          <form class="contact-form" onsubmit="alert('Simulasi: pesan terkirim'); return false;">
+            <div class="form-group">
+              <label for="contact-name">Nama Lengkap</label>
+              <input
+                type="text"
+                id="contact-name"
+                name="name"
+                placeholder="Nama kamu"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input
+                type="email"
+                id="contact-email"
+                name="email"
+                placeholder="emailkamu@example.com"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subjek</label>
+              <input
+                type="text"
+                id="contact-subject"
+                name="subject"
+                placeholder="Contoh: Rekomendasi sepatu untuk pemula"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Pesan</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="4"
+                placeholder="Ceritakan kebutuhan gear atau pertanyaanmu di sini..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Kirim Pesan
+            </button>
+          </form>
+        </div>
+
+        <!-- INFO KONTAK -->
+        <div class="contact-card contact-info-card">
+          <h2>Informasi Kontak</h2>
+          <p class="contact-subtitle">
+            Kamu juga bisa menghubungi kami melalui email atau WhatsApp.
+          </p>
+          <ul class="contact-info-list">
+            <li>
+              <span class="contact-label">Email</span>
+              <a href="mailto:peakgrip@gmail.com"
+                >peakgrip@gmail.com</a
+              >
+              <p>Balasan maksimal 1×24 jam pada hari kerja.</p>
+            </li>
+            <li>
+              <span class="contact-label">WhatsApp (simulasi)</span>
+              <a href="https://wa.me/6281234567890" target="_blank"
+                >+62 812-3456-7890</a
+              >
+              <p>Chat untuk konsultasi gear & ketersediaan stok.</p>
+            </li>
+            <li>
+              <span class="contact-label">Instagram (simulasi)</span>
+              <a href="#" onclick="return false;">@peakgrip.climbing</a>
+              <p>Update promo & tips seputar panjat tebing.</p>
+            </li>
+            <li>
+              <span class="contact-label">Alamat Toko (simulasi)</span>
+              <p>
+                Jl. Tebing Nirwana No. 7<br />
+                Bandung, Jawa Barat
+              </p>
+            </li>
+          </ul>
+          <div class="contact-note">
+            <p>
+              Catatan: seluruh informasi kontak di halaman ini dapat kamu sesuaikan
+              dengan data asli jika suatu saat website ini benar-benar digunakan
+              untuk berjualan.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>
+          <h3>PeakGrip Climbing Store</h3>
+          <p>
+            Toko online peralatan panjat tebing yang berfokus pada safety dan
+            kenyamanan climber di seluruh Indonesia.
+          </p>
+        </div>
+        <div>
+          <h4>Kontak</h4>
+          <p>
+            Email:
+            <a href="mailto:peakgrip@gmail.com"
+              >peakgrip@gmail.com</a
+            >
+          </p>
+          <p>WhatsApp: +62 8xx-xxxx-xxxx</p>
+        </div>
+        <div>
+          <h4>Customer Service</h4>
+          <p>Senin–Jumat: 09.00–18.00</p>
+          <p>Sabtu: 10.00–16.00</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 PeakGrip. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

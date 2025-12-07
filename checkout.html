@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PeakGrip | Checkout</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <span class="logo-icon">🧗</span>
+          <span class="logo-text">PeakGrip</span>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html">Beranda</a>
+          <a href="shop.html">Shop</a>
+          <a href="customer-service.html">Customer Service</a>
+          <a href="about.html">Tentang</a>
+          <a href="contact.html">Kontak</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="nav-btn">Masuk</button>
+          <div class="cart-icon">
+            🛒
+            <span id="cart-count" class="cart-badge">0</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- TITLE -->
+    <section class="section">
+      <div class="container">
+        <h1 class="cart-title">Checkout</h1>
+        <p class="cart-subtitle">
+          Isi data diri dan alamat pengiriman. Proses ini hanya simulasi untuk
+          keperluan portfolio.
+        </p>
+      </div>
+    </section>
+
+    <!-- CHECKOUT CONTENT -->
+    <section class="section cart-section">
+      <div class="container">
+        <p id="checkout-empty-message" class="shop-empty-message" hidden>
+          Keranjang kamu masih kosong. Silakan pilih produk terlebih dahulu di
+          <a href="shop.html">halaman Shop</a>.
+        </p>
+
+        <div id="checkout-layout" class="checkout-layout" hidden>
+          <!-- FORM -->
+          <div class="checkout-form-card">
+            <h2>Data Diri & Alamat</h2>
+            <form id="checkout-form" class="contact-form">
+              <div class="form-group">
+                <label for="co-name">Nama Lengkap</label>
+                <input
+                  type="text"
+                  id="co-name"
+                  name="name"
+                  required
+                  placeholder="Nama sesuai penerima paket"
+                />
+              </div>
+              <div class="form-group">
+                <label for="co-email">Email</label>
+                <input
+                  type="email"
+                  id="co-email"
+                  name="email"
+                  required
+                  placeholder="emailkamu@example.com"
+                />
+              </div>
+              <div class="form-group">
+                <label for="co-phone">Nomor WhatsApp</label>
+                <input
+                  type="tel"
+                  id="co-phone"
+                  name="phone"
+                  required
+                  placeholder="Contoh: 0812xxxxxxx"
+                />
+              </div>
+              <div class="form-group">
+                <label for="co-address">Alamat Lengkap</label>
+                <textarea
+                  id="co-address"
+                  name="address"
+                  rows="3"
+                  required
+                  placeholder="Nama jalan, nomor rumah, RT/RW, kecamatan, kode pos"
+                ></textarea>
+              </div>
+              <div class="form-group">
+                <label for="co-city">Kota/Kabupaten</label>
+                <input
+                  type="text"
+                  id="co-city"
+                  name="city"
+                  required
+                  placeholder="Contoh: Bandung"
+                />
+              </div>
+              <div class="form-group">
+                <label for="co-shipping">Metode Pengiriman (simulasi)</label>
+                <select id="co-shipping" name="shipping" required>
+                  <option value="">Pilih metode pengiriman</option>
+                  <option value="reg">Reguler (2–5 hari kerja)</option>
+                  <option value="exp">Express (1–2 hari kerja)</option>
+                  <option value="cod">COD (jika tersedia)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="co-payment">Metode Pembayaran (simulasi)</label>
+                <select id="co-payment" name="payment" required>
+                  <option value="">Pilih metode pembayaran</option>
+                  <option value="transfer">Transfer Bank</option>
+                  <option value="ewallet">E-Wallet</option>
+                  <option value="cod">Bayar di Tempat (COD)</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">
+                Buat Pesanan (Simulasi)
+              </button>
+              <p class="checkout-note">
+                * Tidak ada transaksi nyata yang terjadi. Halaman ini hanya
+                digunakan untuk menunjukkan alur checkout di portfolio kamu.
+              </p>
+            </form>
+          </div>
+
+          <!-- SUMMARY -->
+          <aside class="checkout-summary-card">
+            <h2>Ringkasan Pesanan</h2>
+            <div id="checkout-items" class="checkout-items"></div>
+            <div class="cart-summary-row">
+              <span>Total item</span>
+              <span id="checkout-summary-count">0</span>
+            </div>
+            <div class="cart-summary-row">
+              <span>Subtotal</span>
+              <span id="checkout-summary-total">Rp 0</span>
+            </div>
+            <p class="cart-summary-note">
+              Ongkos kirim dan total akhir tidak benar-benar dihitung. Angka di
+              atas hanya estimasi berdasarkan subtotal produk.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>
+          <h3>PeakGrip Climbing Store</h3>
+          <p>
+            Toko online peralatan panjat tebing yang berfokus pada safety dan
+            kenyamanan climber di seluruh Indonesia.
+          </p>
+        </div>
+        <div>
+          <h4>Kontak</h4>
+          <p>
+            Email:
+            <a href="mailto:satriaparama123@gmail.com"
+              >satriaparama123@gmail.com</a
+            >
+          </p>
+          <p>WhatsApp: +62 8xx-xxxx-xxxx</p>
+        </div>
+        <div>
+          <h4>Customer Service</h4>
+          <p>Senin–Jumat: 09.00–18.00</p>
+          <p>Sabtu: 10.00–16.00</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 PeakGrip. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
